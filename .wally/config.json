@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "deploy": {
+    "command": "",
+    "guide": "",
+    "verify": "",
+    "rollback": "",
+    "readiness": "pending",
+    "gaps": [
+      "No deploy command found in the candidate files",
+      "No target deployment environment specified",
+      "No credential acquisition method described",
+      "No verification command found",
+      "No rollback command found"
+    ]
+  },
+  "it": {
+    "command": "",
+    "guide": "",
+    "success_criteria": "",
+    "readiness": "pending",
+    "gaps": [
+      "No integration test command found in the candidate files",
+      "No acceptance or success criteria described"
+    ]
+  }
+}
